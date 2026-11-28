@@ -239,7 +239,7 @@
     "spar_nl"
    ],
    "proxy": [],
-   "coverage": 0.478
+   "coverage": 0.487
   },
   "UA": {
    "updated": "2026-11-28",
@@ -248,7 +248,7 @@
     "silpo"
    ],
    "proxy": [],
-   "coverage": 0.496
+   "coverage": 0.487
   },
   "AM": {
    "updated": "2026-11-28",
@@ -275,7 +275,7 @@
     "rema1000_dk"
    ],
    "proxy": [],
-   "coverage": 0.434
+   "coverage": 0.442
   },
   "NO": {
    "updated": "2026-11-28",
@@ -293,7 +293,7 @@
     "voli"
    ],
    "proxy": [],
-   "coverage": 0.354
+   "coverage": 0.336
   },
   "CZ": {
    "updated": "2026-11-28",
