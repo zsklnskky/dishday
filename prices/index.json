@@ -46,7 +46,7 @@
     "auchan_ro"
    ],
    "proxy": [],
-   "coverage": 0.292
+   "coverage": 0.283
   },
   "SE": {
    "updated": "2026-11-29",
@@ -198,7 +198,7 @@
     "lidl_gr"
    ],
    "proxy": [],
-   "coverage": 0.088
+   "coverage": 0.115
   },
   "RS": {
    "updated": "2026-11-29",
@@ -216,7 +216,7 @@
     "lidl_cy"
    ],
    "proxy": [],
-   "coverage": 0.088
+   "coverage": 0.097
   },
   "FR": {
    "updated": "2026-11-29",
@@ -257,7 +257,7 @@
     "sas"
    ],
    "proxy": [],
-   "coverage": 0.416
+   "coverage": 0.389
   },
   "IE": {
    "updated": "2026-11-29",
