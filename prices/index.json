@@ -8,7 +8,7 @@
     "kaufland_de"
    ],
    "proxy": [],
-   "coverage": 0.257
+   "coverage": 0.248
   },
   "ES": {
    "updated": "2026-12-04",
@@ -26,7 +26,7 @@
     "frisco"
    ],
    "proxy": [],
-   "coverage": 0.469
+   "coverage": 0.46
   },
   "GB": {
    "updated": "2026-12-04",
@@ -46,7 +46,7 @@
     "auchan_ro"
    ],
    "proxy": [],
-   "coverage": 0.31
+   "coverage": 0.292
   },
   "SE": {
    "updated": "2026-12-04",
@@ -248,7 +248,7 @@
     "silpo"
    ],
    "proxy": [],
-   "coverage": 0.496
+   "coverage": 0.487
   },
   "AM": {
    "updated": "2026-12-04",
@@ -257,7 +257,7 @@
     "sas"
    ],
    "proxy": [],
-   "coverage": 0.398
+   "coverage": 0.389
   },
   "IE": {
    "updated": "2026-12-04",
