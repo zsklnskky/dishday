@@ -248,7 +248,7 @@
     "silpo"
    ],
    "proxy": [],
-   "coverage": 0.487
+   "coverage": 0.478
   },
   "AM": {
    "updated": "2026-12-05",
@@ -257,7 +257,7 @@
     "sas"
    ],
    "proxy": [],
-   "coverage": 0.407
+   "coverage": 0.389
   },
   "IE": {
    "updated": "2026-12-05",
@@ -293,7 +293,7 @@
     "voli"
    ],
    "proxy": [],
-   "coverage": 0.336
+   "coverage": 0.31
   },
   "CZ": {
    "updated": "2026-12-05",
