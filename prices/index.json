@@ -198,7 +198,7 @@
     "lidl_gr"
    ],
    "proxy": [],
-   "coverage": 0.088
+   "coverage": 0.097
   },
   "RS": {
    "updated": "2026-12-06",
@@ -216,7 +216,7 @@
     "lidl_cy"
    ],
    "proxy": [],
-   "coverage": 0.08
+   "coverage": 0.115
   },
   "FR": {
    "updated": "2026-12-06",
