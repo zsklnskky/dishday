@@ -46,7 +46,7 @@
     "auchan_ro"
    ],
    "proxy": [],
-   "coverage": 0.292
+   "coverage": 0.31
   },
   "SE": {
    "updated": "2026-12-09",
@@ -140,7 +140,7 @@
     "aldi_ch"
    ],
    "proxy": [],
-   "coverage": 0.23
+   "coverage": 0.221
   },
   "SI": {
    "updated": "2026-12-09",
@@ -151,7 +151,7 @@
     "tus"
    ],
    "proxy": [],
-   "coverage": 0.204
+   "coverage": 0.15
   },
   "IT": {
    "updated": "2026-12-09",
@@ -180,7 +180,7 @@
     "kaufland_sk"
    ],
    "proxy": [],
-   "coverage": 0.345
+   "coverage": 0.354
   },
   "MT": {
    "updated": "2026-12-09",
@@ -360,7 +360,7 @@
     "plodine"
    ],
    "proxy": [],
-   "coverage": 0.496
+   "coverage": 0.504
   },
   "BG": {
    "updated": "2026-12-09",

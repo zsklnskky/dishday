@@ -171,64 +171,64 @@
  "src": "https://www.exchangerate-api.com",
  "usd": {
   "EUR": {
-   "rate": 0.920685,
-   "date": "09 Dec 2026",
-   "src": "exchangerate-api.com"
+   "rate": 0.919118,
+   "date": "2026-12-09",
+   "src": "ECB data-api.ecb.europa.eu EXR"
   },
   "BAM": {
-   "rate": 1.80076,
-   "date": "09 Dec 2026",
-   "src": "exchangerate-api.com"
+   "rate": 1.797638,
+   "date": "2026-12-09",
+   "src": "фиксированный 1.95583 BAM/EUR + ECB data-api.ecb.europa.eu EXR"
   },
   "CHF": {
-   "rate": 0.855539,
-   "date": "09 Dec 2026",
-   "src": "exchangerate-api.com"
+   "rate": 0.855055,
+   "date": "2026-12-09",
+   "src": "ECB data-api.ecb.europa.eu EXR"
   },
   "CZK": {
-   "rate": 22.54216,
-   "date": "09 Dec 2026",
-   "src": "exchangerate-api.com"
+   "rate": 22.475184,
+   "date": "2026-12-09",
+   "src": "ECB data-api.ecb.europa.eu EXR"
   },
   "DKK": {
-   "rate": 6.887608,
-   "date": "09 Dec 2026",
-   "src": "exchangerate-api.com"
+   "rate": 6.869669,
+   "date": "2026-12-09",
+   "src": "ECB data-api.ecb.europa.eu EXR"
   },
   "GBP": {
-   "rate": 0.768903,
-   "date": "09 Dec 2026",
-   "src": "exchangerate-api.com"
+   "rate": 0.766452,
+   "date": "2026-12-09",
+   "src": "ECB data-api.ecb.europa.eu EXR"
   },
   "HUF": {
-   "rate": 339.324741,
-   "date": "09 Dec 2026",
-   "src": "exchangerate-api.com"
+   "rate": 338.308824,
+   "date": "2026-12-09",
+   "src": "ECB data-api.ecb.europa.eu EXR"
   },
   "ISK": {
-   "rate": 126.300435,
-   "date": "09 Dec 2026",
-   "src": "exchangerate-api.com"
+   "rate": 125.735294,
+   "date": "2026-12-09",
+   "src": "ECB data-api.ecb.europa.eu EXR"
   },
   "NOK": {
-   "rate": 9.864715,
-   "date": "09 Dec 2026",
-   "src": "exchangerate-api.com"
+   "rate": 9.837316,
+   "date": "2026-12-09",
+   "src": "ECB data-api.ecb.europa.eu EXR"
   },
   "PLN": {
-   "rate": 4.098356,
-   "date": "09 Dec 2026",
-   "src": "exchangerate-api.com"
+   "rate": 4.08989,
+   "date": "2026-12-09",
+   "src": "ECB data-api.ecb.europa.eu EXR"
   },
   "RON": {
-   "rate": 4.925036,
-   "date": "09 Dec 2026",
-   "src": "exchangerate-api.com"
+   "rate": 4.91636,
+   "date": "2026-12-09",
+   "src": "ECB data-api.ecb.europa.eu EXR"
   },
   "SEK": {
-   "rate": 10.349175,
-   "date": "09 Dec 2026",
-   "src": "exchangerate-api.com"
+   "rate": 10.33364,
+   "date": "2026-12-09",
+   "src": "ECB data-api.ecb.europa.eu EXR"
   },
   "BYN": {
    "rate": 3.0482,
