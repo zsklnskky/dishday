@@ -198,7 +198,7 @@
     "lidl_gr"
    ],
    "proxy": [],
-   "coverage": 0.142
+   "coverage": 0.124
   },
   "RS": {
    "updated": "2026-12-16",
@@ -216,7 +216,7 @@
     "lidl_cy"
    ],
    "proxy": [],
-   "coverage": 0.142
+   "coverage": 0.115
   },
   "FR": {
    "updated": "2026-12-16",
@@ -248,7 +248,7 @@
     "silpo"
    ],
    "proxy": [],
-   "coverage": 0.478
+   "coverage": 0.487
   },
   "AM": {
    "updated": "2026-12-16",
@@ -275,7 +275,7 @@
     "rema1000_dk"
    ],
    "proxy": [],
-   "coverage": 0.434
+   "coverage": 0.425
   },
   "NO": {
    "updated": "2026-12-16",
