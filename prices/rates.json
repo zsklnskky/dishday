@@ -171,94 +171,94 @@
  "src": "https://www.exchangerate-api.com",
  "usd": {
   "EUR": {
-   "rate": 0.93423,
-   "date": "2026-12-16",
-   "src": "ECB data-api.ecb.europa.eu EXR"
+   "rate": 0.935267,
+   "date": "17 Dec 2026",
+   "src": "exchangerate-api.com"
   },
   "BAM": {
-   "rate": 1.827195,
-   "date": "2026-12-16",
-   "src": "фиксированный 1.95583 BAM/EUR + ECB data-api.ecb.europa.eu EXR"
+   "rate": 1.829223,
+   "date": "17 Dec 2026",
+   "src": "exchangerate-api.com"
   },
   "CHF": {
-   "rate": 0.871263,
-   "date": "2026-12-16",
-   "src": "ECB data-api.ecb.europa.eu EXR"
+   "rate": 0.872317,
+   "date": "17 Dec 2026",
+   "src": "exchangerate-api.com"
   },
   "CZK": {
-   "rate": 22.90639,
-   "date": "2026-12-16",
-   "src": "ECB data-api.ecb.europa.eu EXR"
+   "rate": 22.939775,
+   "date": "17 Dec 2026",
+   "src": "exchangerate-api.com"
   },
   "DKK": {
-   "rate": 6.984118,
-   "date": "2026-12-16",
-   "src": "ECB data-api.ecb.europa.eu EXR"
+   "rate": 6.9821,
+   "date": "17 Dec 2026",
+   "src": "exchangerate-api.com"
   },
   "GBP": {
-   "rate": 0.783679,
-   "date": "2026-12-16",
-   "src": "ECB data-api.ecb.europa.eu EXR"
+   "rate": 0.783388,
+   "date": "17 Dec 2026",
+   "src": "exchangerate-api.com"
   },
   "HUF": {
-   "rate": 343.310912,
-   "date": "2026-12-16",
-   "src": "ECB data-api.ecb.europa.eu EXR"
+   "rate": 343.481611,
+   "date": "17 Dec 2026",
+   "src": "exchangerate-api.com"
   },
   "ISK": {
-   "rate": 127.615845,
-   "date": "2026-12-16",
-   "src": "ECB data-api.ecb.europa.eu EXR"
+   "rate": 127.429003,
+   "date": "17 Dec 2026",
+   "src": "exchangerate-api.com"
   },
   "NOK": {
-   "rate": 10.123786,
-   "date": "2026-12-16",
-   "src": "ECB data-api.ecb.europa.eu EXR"
+   "rate": 10.140036,
+   "date": "17 Dec 2026",
+   "src": "exchangerate-api.com"
   },
   "PLN": {
-   "rate": 4.174421,
-   "date": "2026-12-16",
-   "src": "ECB data-api.ecb.europa.eu EXR"
+   "rate": 4.180322,
+   "date": "17 Dec 2026",
+   "src": "exchangerate-api.com"
   },
   "RON": {
-   "rate": 4.995422,
-   "date": "2026-12-16",
-   "src": "ECB data-api.ecb.europa.eu EXR"
+   "rate": 4.994004,
+   "date": "17 Dec 2026",
+   "src": "exchangerate-api.com"
   },
   "SEK": {
-   "rate": 10.620796,
-   "date": "2026-12-16",
-   "src": "ECB data-api.ecb.europa.eu EXR"
+   "rate": 10.644033,
+   "date": "17 Dec 2026",
+   "src": "exchangerate-api.com"
   },
   "BYN": {
-   "rate": 3.041,
-   "date": "2026-12-17",
-   "src": "НБРБ api.nbrb.by"
+   "rate": 3.050721,
+   "date": "17 Dec 2026",
+   "src": "exchangerate-api.com"
   },
   "RUB": {
-   "rate": 83.0081,
-   "date": "2026-12-17",
-   "src": "НБРБ api.nbrb.by, кросс-курс"
+   "rate": 83.30844,
+   "date": "17 Dec 2026",
+   "src": "exchangerate-api.com"
   },
   "KZT": {
-   "rate": 466.855,
-   "date": "2026-12-17",
-   "src": "НБРБ api.nbrb.by, кросс-курс"
+   "rate": 466.893379,
+   "date": "17 Dec 2026",
+   "src": "exchangerate-api.com"
   },
   "UAH": {
-   "rate": 45.2193,
-   "date": "2026-12-17",
-   "src": "НБРБ api.nbrb.by, кросс-курс"
+   "rate": 45.356816,
+   "date": "17 Dec 2026",
+   "src": "exchangerate-api.com"
   },
   "AMD": {
-   "rate": 358.6508,
-   "date": "2026-12-17",
-   "src": "НБРБ api.nbrb.by, кросс-курс"
+   "rate": 359.274493,
+   "date": "17 Dec 2026",
+   "src": "exchangerate-api.com"
   },
   "MDL": {
-   "rate": 18.6851,
-   "date": "2026-12-17",
-   "src": "НБРБ api.nbrb.by, кросс-курс"
+   "rate": 18.602805,
+   "date": "17 Dec 2026",
+   "src": "exchangerate-api.com"
   },
   "GEL": {
    "rate": 2.585726,
