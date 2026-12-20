@@ -248,7 +248,7 @@
     "silpo"
    ],
    "proxy": [],
-   "coverage": 0.504
+   "coverage": 0.496
   },
   "AM": {
    "updated": "2026-12-20",
@@ -284,7 +284,7 @@
     "oda"
    ],
    "proxy": [],
-   "coverage": 0.345
+   "coverage": 0.336
   },
   "ME": {
    "updated": "2026-12-20",
@@ -370,7 +370,7 @@
     "fantastico"
    ],
    "proxy": [],
-   "coverage": 0.31
+   "coverage": 0.301
   },
   "LU": {
    "updated": "2026-12-20",
