@@ -46,7 +46,7 @@
     "auchan_ro"
    ],
    "proxy": [],
-   "coverage": 0.31
+   "coverage": 0.319
   },
   "SE": {
    "updated": "2026-12-22",
@@ -171,7 +171,7 @@
     "auchan_pt"
    ],
    "proxy": [],
-   "coverage": 0.372
+   "coverage": 0.363
   },
   "SK": {
    "updated": "2026-12-22",
@@ -248,7 +248,7 @@
     "silpo"
    ],
    "proxy": [],
-   "coverage": 0.504
+   "coverage": 0.496
   },
   "AM": {
    "updated": "2026-12-22",
@@ -284,7 +284,7 @@
     "oda"
    ],
    "proxy": [],
-   "coverage": 0.345
+   "coverage": 0.221
   },
   "ME": {
    "updated": "2026-12-22",
@@ -293,7 +293,7 @@
     "voli"
    ],
    "proxy": [],
-   "coverage": 0.336
+   "coverage": 0.345
   },
   "CZ": {
    "updated": "2026-12-22",
