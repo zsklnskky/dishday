@@ -8,7 +8,7 @@
     "kaufland_de"
    ],
    "proxy": [],
-   "coverage": 0.274
+   "coverage": 0.248
   },
   "ES": {
    "updated": "2026-12-23",
@@ -46,7 +46,7 @@
     "auchan_ro"
    ],
    "proxy": [],
-   "coverage": 0.319
+   "coverage": 0.301
   },
   "SE": {
    "updated": "2026-12-23",
@@ -171,7 +171,7 @@
     "auchan_pt"
    ],
    "proxy": [],
-   "coverage": 0.372
+   "coverage": 0.381
   },
   "SK": {
    "updated": "2026-12-23",
@@ -284,7 +284,7 @@
     "oda"
    ],
    "proxy": [],
-   "coverage": 0.336
+   "coverage": 0.327
   },
   "ME": {
    "updated": "2026-12-23",
@@ -360,7 +360,7 @@
     "plodine"
    ],
    "proxy": [],
-   "coverage": 0.522
+   "coverage": 0.513
   },
   "BG": {
    "updated": "2026-12-23",
