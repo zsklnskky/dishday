@@ -46,7 +46,7 @@
     "auchan_ro"
    ],
    "proxy": [],
-   "coverage": 0.301
+   "coverage": 0.292
   },
   "SE": {
    "updated": "2026-12-26",
@@ -284,7 +284,7 @@
     "oda"
    ],
    "proxy": [],
-   "coverage": 0.363
+   "coverage": 0.354
   },
   "ME": {
    "updated": "2026-12-26",
@@ -293,7 +293,7 @@
     "voli"
    ],
    "proxy": [],
-   "coverage": 0.363
+   "coverage": 0.336
   },
   "CZ": {
    "updated": "2026-12-26",
