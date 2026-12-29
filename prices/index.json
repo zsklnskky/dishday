@@ -17,7 +17,7 @@
     "consum"
    ],
    "proxy": [],
-   "coverage": 0.389
+   "coverage": 0.407
   },
   "PL": {
    "updated": "2026-12-29",
@@ -46,7 +46,7 @@
     "auchan_ro"
    ],
    "proxy": [],
-   "coverage": 0.301
+   "coverage": 0.31
   },
   "SE": {
    "updated": "2026-12-29",
@@ -151,7 +151,7 @@
     "tus"
    ],
    "proxy": [],
-   "coverage": 0.15
+   "coverage": 0.168
   },
   "IT": {
    "updated": "2026-12-29",
@@ -248,7 +248,7 @@
     "silpo"
    ],
    "proxy": [],
-   "coverage": 0.504
+   "coverage": 0.496
   },
   "AM": {
    "updated": "2026-12-29",
