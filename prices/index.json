@@ -257,7 +257,7 @@
     "sas"
    ],
    "proxy": [],
-   "coverage": 0.372
+   "coverage": 0.354
   },
   "IE": {
    "updated": "2026-12-31",
@@ -284,7 +284,7 @@
     "oda"
    ],
    "proxy": [],
-   "coverage": 0.381
+   "coverage": 0.372
   },
   "ME": {
    "updated": "2026-12-31",
@@ -293,7 +293,7 @@
     "voli"
    ],
    "proxy": [],
-   "coverage": 0.327
+   "coverage": 0.319
   },
   "CZ": {
    "updated": "2026-12-31",
